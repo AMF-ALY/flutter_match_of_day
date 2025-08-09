@@ -1,0 +1,8 @@
+{
+  "dart.debugSdkLibraries": false,
+  "dart.debugExternalLibraries": false,
+  "C_Cpp.errorSquiggles": "disabled",
+  "C_Cpp.autocomplete": "disabled",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "flutter.runOnDevice": true
+}
